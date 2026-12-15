@@ -1,0 +1,7 @@
+# Requires Python 3.10+. Versions are the ones this project is tested with.
+streamlit==1.64.0
+plotly==7.1.0
+pandas==3.0.6
+fastapi==0.141.1
+pydantic==2.13.5
+uvicorn==0.54.0

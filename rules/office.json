@@ -1,0 +1,37 @@
+{
+  "Possible HVAC problem": {
+    "severity": "HIGH",
+    "conditions": [["temperature", ">", 26], ["energy", ">", 6]],
+    "actions": ["Check HVAC operation", "Check airflow", "Check equipment status"]
+  },
+  "Temperature too high": {
+    "severity": "MEDIUM",
+    "conditions": [["temperature", ">", 28]],
+    "actions": ["Check thermostat setting", "Check cooling is switched on"]
+  },
+  "Temperature too low": {
+    "severity": "MEDIUM",
+    "conditions": [["temperature", "<", 18]],
+    "actions": ["Check thermostat setting", "Check heating is switched on"]
+  },
+  "Energy used in empty room": {
+    "severity": "MEDIUM",
+    "conditions": [["occupancy", "==", 0], ["energy", ">", 4]],
+    "actions": ["Check for equipment left running", "Verify occupancy sensor reading"]
+  },
+  "High energy use": {
+    "severity": "LOW",
+    "conditions": [["energy", ">", 7]],
+    "actions": ["Check for equipment left running"]
+  },
+  "Humidity too high": {
+    "severity": "LOW",
+    "conditions": [["humidity", ">", 65]],
+    "actions": ["Check HVAC humidity control / ventilation"]
+  },
+  "Humidity too low": {
+    "severity": "LOW",
+    "conditions": [["humidity", "<", 30]],
+    "actions": ["Check HVAC humidity control / humidifier"]
+  }
+}

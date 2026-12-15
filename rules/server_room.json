@@ -1,0 +1,27 @@
+{
+  "Possible cooling failure": {
+    "severity": "HIGH",
+    "conditions": [["temperature", ">", 24], ["energy", ">", 6]],
+    "actions": ["Check CRAC/cooling units", "Check airflow and blocked vents", "Prepare to shut down non-critical servers"]
+  },
+  "Temperature too high": {
+    "severity": "HIGH",
+    "conditions": [["temperature", ">", 27]],
+    "actions": ["Check cooling units", "Check hot-aisle containment"]
+  },
+  "Temperature too low": {
+    "severity": "LOW",
+    "conditions": [["temperature", "<", 15]],
+    "actions": ["Check cooling set point"]
+  },
+  "Humidity too high": {
+    "severity": "MEDIUM",
+    "conditions": [["humidity", ">", 60]],
+    "actions": ["Check dehumidifier", "Look for water leaks"]
+  },
+  "Humidity too low": {
+    "severity": "MEDIUM",
+    "conditions": [["humidity", "<", 40]],
+    "actions": ["Check humidifier (static electricity risk)"]
+  }
+}
