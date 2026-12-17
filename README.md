@@ -19,7 +19,7 @@ simulated sensors / devices
 validation      missing values, wrong types, out-of-range values,
                 incorrect/future timestamps, duplicate readings
         ▼
-fault rules     if/then rules stored in a RULES dictionary (detection.py),
+fault rules     if/then rules in the DEFAULT_RULES dictionary (detection.py),
                 or loaded from a building's JSON file (rules/*.json)
         ▼
 storage         SQLite (building.db): every reading, valid or not, plus alerts
@@ -192,4 +192,4 @@ rules, PostgreSQL/TimescaleDB, MQTT ingestion, and Docker.
 
 ## License
 
-Personal/educational project. Add a license before distributing publicly.
+MIT License. See [LICENSE](LICENSE).

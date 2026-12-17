@@ -10,7 +10,8 @@ normal.
 `notify_building_system` is a deliberate stub: this project is an
 educational simulation and does not control real equipment. A real
 integration would need validation, security, fail-safe behavior, and
-professional engineering review (see README "Important Note").
+professional engineering review (see the "Educational simulation" note
+in the README).
 """
 
 from database import connect

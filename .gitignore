@@ -3,7 +3,3 @@ __pycache__/
 .venv/
 venv/
 building.db
-
-# Not part of the published project
-.claude/
-Smart_Building_Intelligence_Platform_README (1).pdf
